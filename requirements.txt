@@ -1,0 +1,5 @@
+colab-cli
+google-auth
+google-auth-oauthlib
+httpx
+requests

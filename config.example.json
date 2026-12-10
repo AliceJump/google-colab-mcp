@@ -1,0 +1,6 @@
+{
+  "endpoint": "https://colaboratory.googleapis.com/mcp",
+  "proxy_url": "",
+  "account_email": "",
+  "quota_project": "<YOUR_GCP_PROJECT_ID>"
+}
