@@ -2,10 +2,10 @@
 
 将 Google 官方托管的 Colab 远程 MCP 端点（`https://colaboratory.googleapis.com/mcp`）通过本地 `stdio` 桥接给任意桌面 MCP 客户端（如 Antigravity、Claude Desktop、Cursor 等）使用，支持本地 OAuth2 自动刷新、GCP 配额项目头（`x-goog-user-project`）自动注入与可选本地 HTTP 代理转发。
 
-## 1. 安装与首次登录
+## 1. 安装与首次登录（需 Python 3.12+）
 
 ```powershell
-uv venv .venv
+uv venv --python 3.12 .venv
 uv pip install --python .venv/Scripts/python.exe -r requirements.txt
 Copy-Item config.example.json config.json
 ```

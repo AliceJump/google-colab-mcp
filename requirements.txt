@@ -1,4 +1,4 @@
-colab-cli
+google-colab-cli>=0.8.0
 google-auth
 google-auth-oauthlib
 httpx
